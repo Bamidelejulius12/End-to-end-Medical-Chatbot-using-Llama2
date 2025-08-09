@@ -50,5 +50,22 @@ qa = RetrievalQA.from_chain_type(
 def index():
     return render_template('chat.html')
 
+@app.route("/get", methods=["GET", "POST"])
+def chat():
+    try:
+        msg = request.form['msg']
+        print("User message:", msg)
+
+        result = qa({"query": msg})
+        print("Response: ", result.get("result", "No result key"))
+        
+        return str(result.get("result", "Error: No result returned"))
+
+    except Exception as e:
+        print("Error in chat():", e)
+        return f"Error: {str(e)}", 500
+
+
 if __name__ == '__main__':
     app.run(host = "0.0.0.0", port = 8080, debug = True)
+
