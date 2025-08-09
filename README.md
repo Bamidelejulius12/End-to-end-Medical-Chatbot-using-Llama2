@@ -41,3 +41,4 @@ python app.py
 -Flask
 -Meta Llama
 - Pinecone
+- pincone-client
