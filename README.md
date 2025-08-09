@@ -34,3 +34,10 @@ python store_index.py
 #finally run the following command
 python app.py
 ````
+
+# Techstack used
+-python 3.8
+-Langchain
+-Flask
+-Meta Llama
+- Pinecone
