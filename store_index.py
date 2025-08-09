@@ -24,11 +24,11 @@ pc = Pinecone(
 )
 
 
-texts = [t.page_content for t in text_chunks]
+# texts = [t.page_content for t in text_chunks]
 
-docsearch = PineconeVectorStore.from_texts(
-    texts=texts,
-    embedding=embeddings,
-    index_name=index_name
-)
+# docsearch = PineconeVectorStore.from_texts(
+#     texts=texts,
+#     embedding=embeddings,
+#     index_name=index_name
+# )
 
